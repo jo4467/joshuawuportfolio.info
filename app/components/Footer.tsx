@@ -27,7 +27,7 @@ export default function Footer() {
             <ul style={{ textAlign: "left", paddingLeft: "1.2rem" }}>
               <li>Bootstrap Template downloaded from Start Bootstrap</li>
               <li>Rebuilt with Next.js, React, and TypeScript</li>
-              <li>Version Control through Git and GitHub Pages used to deploy</li>
+              <li>Version Control through Git and Vercel used to deploy</li>
               <li>Domain from Porkbun</li>
             </ul>
           </div>
