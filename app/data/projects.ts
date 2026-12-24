@@ -1,0 +1,108 @@
+export type Project = {
+  id: string;
+  title: string;
+  image: string;
+  alt: string;
+  description?: string;
+  links?: { label: string; url: string; text?: string }[];
+  skills?: string[];
+  extraImages?: { src: string; alt: string }[];
+};
+
+export const projects: Project[] = [
+  {
+    id: "card-shuffler",
+    title: "Automatic Card Shuffler",
+    image: "/assets/portfolio/project1.png",
+    alt: "Automatic Card Shuffler",
+    description:
+      "This is an Automatic Card Shuffler I built as a personal project for the trading card game Magic: The Gathering. The system uses an ultrasonic sensor to detect the presence of the cards, and uses 2 flywheels attached to DC motors to spin the cards into the middle pile. The system automatically stops when it detects that all cards have been shuffled. I personally did all the CAD prototyping, the electrical circuit design, and the programming. I later furthered this project by expanding upon it for Senior Capstone.",
+    links: [
+      { label: "Video Link", url: "https://www.youtube.com/watch?v=cs_fdS0fooY" },
+      { label: "Capstone Final Report", url: "/assets/portfolio/capstone.pdf", text: "View PDF" },
+    ],
+    skills: ["STM32", "I2C", "C", "SolidWorks", "3D-Printing", "Electrical System Testing", "Soldering"],
+  },
+  {
+    id: "airflow-tube",
+    title: "Self-Stabilizing Airflow Tube",
+    image: "/assets/portfolio/project2.png",
+    alt: "Self-Stabilizing Airflow Tube",
+    description:
+      "A group project made for a controls class at Georgia Tech. The project served as an attempt to recreate several controls principles learnt in class. The system blows air into the tube via an intake fan and airfoils at the back adjust to keep the tube maintained at a fixed angle. A gyro sensor with 2 servos are used to implement the lead controller tuned with loop shaping.",
+    links: [
+      {
+        label: "Link to Powerpoint",
+        url: "https://docs.google.com/presentation/d/1KJg9theQpdgWBQu4l4phxjcih-DgZs0yl37jk4aPrtk/edit?usp=sharing",
+        text: "View Slides",
+      },
+    ],
+    skills: ["Control Systems Design", "3D Printing", "Soldering", "C++", "Arduino", "CAD"],
+  },
+  {
+    id: "lol-predictor",
+    title: "League of Legends Championship Predictor",
+    image: "/assets/portfolio/project3.jpg",
+    alt: "League of Legends Championship Predictor",
+    description:
+      "Created a ML model to predict the winner of the 2024 League of Legends World Championship for a class project. After processing data from an entire season of games, I passed the data through a prediction pipeline made up of a Logistic Regression, a Random Forest, and a LSTM Model. The model achieved a 90%+ accuracy in determining game victors based on match statistics and overall produced an average ranking deviation of 2.5 for the final team placements.",
+    links: [{ label: "Detailed Video", url: "https://www.youtube.com/watch?v=rhbuzXaauHI" }],
+    skills: ["Excel", "PyTorch", "TensorFlow", "Data Processing", "Sklearn", "Github", "Pandas", "Python", "Keras"],
+  },
+  {
+    id: "me2110",
+    title: "ME2110 Robotics Competition",
+    image: "/assets/portfolio/project4.png",
+    alt: "ME2110 Robotics Competition",
+    description:
+      "This project was for a robotics competition for the Georgia Tech ME2110 Design Competition class. The competition rules required a fully autonomous system with limits on budget, size, and number of actuators. My team and I went through the entire product development lifecycle from start to finish to create a robot that finished top 16 in the class.",
+    links: [{ label: "Full Report", url: "/assets/portfolio/2110final.pdf", text: "View PDF" }],
+    skills: ["Machining", "Prototyping", "SolidWorks", "BoM", "C++", "HoQ", "Arduino", "CAD"],
+  },
+  {
+    id: "swan-neck",
+    title: "Swan-Neck Mount for HyTech Racing",
+    image: "/assets/portfolio/project5.png",
+    alt: "Swan-Neck Mount",
+  },
+  {
+    id: "radio-board",
+    title: "Radio Board Redesign for RoboWrestling",
+    image: "/assets/portfolio/project6.png",
+    alt: "Radio Board PCB Redesign",
+  },
+];
+
+export const research: Project[] = [
+  {
+    id: "printer-attack",
+    title: "3D Printer Undetectable Geometric Attack",
+    image: "/assets/portfolio/hackscreenshot.png",
+    alt: "3D Printer Undetectable Geometric Attack",
+    description:
+      "Worked on a project in Dr Jun Ueda's lab to prove a fundamental flaw in a Delta Parallel Robot allowing for undetectable attacks on 3D Printers with similar configuration. The project involved tearing apart an FLSUN 3D printer in order to implement a physical hardware attack which would replicate a theoretically possible software attack. Step signals from the PCB were rewired to a hack board and then back to their subsequent motors in order to implement the hack. Paper to be published soon.",
+    skills: ["Oscilloscope", "Multimeter", "STM32", "SPI", "C", "Gcode", "Mechatronics"],
+    extraImages: [
+      { src: "/assets/portfolio/work_flow_nominal.png", alt: "Standard flowchart" },
+      { src: "/assets/portfolio/work_flow_hacked.png", alt: "Hacked flowchart" },
+    ],
+  },
+  {
+    id: "ros-migration",
+    title: "ROS 1 to ROS 2 Migration for miniature AV",
+    image: "/assets/portfolio/research2.png",
+    alt: "ROS 1 to ROS 2 Migration",
+  },
+  {
+    id: "ndt-end-effector",
+    title: "Nondestructive Testing End Effector",
+    image: "/assets/portfolio/research3.png",
+    alt: "Nondestructive Testing End Effector",
+  },
+  {
+    id: "foot-sensor-mount",
+    title: "Humanoid Robot Foot Sensor Mount",
+    image: "/assets/portfolio/research4.png",
+    alt: "Humanoid Robot Sensor Mount",
+  },
+];

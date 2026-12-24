@@ -1,21 +1,26 @@
-"use client"; // this component is interactive (the menu button), so it runs in the browser
+"use client";
 
 import { useState } from "react";
 import Link from "next/link";
+import { useScrolledPast } from "../hooks/useScrolledPast";
 
 const links = [
-  { href: "/", label: "HOME" },
+  { href: "/#page-top", label: "HOME" },
   { href: "/portfolio", label: "PORTFOLIO" },
   { href: "/#contact", label: "CONTACT" },
 ];
 
 export default function Navbar() {
-  const [open, setOpen] = useState(false); // is the mobile menu open?
+  const [open, setOpen] = useState(false);
+  const shrink = useScrolledPast(100);
 
   return (
-    <nav className="navbar navbar-expand-lg bg-secondary fixed-top" id="mainNav">
+    <nav
+      className={`navbar navbar-expand-lg bg-secondary fixed-top ${shrink ? "navbar-shrink" : ""}`}
+      id="mainNav"
+    >
       <div className="container">
-        <Link className="navbar-brand" href="/">Joshua Wu</Link>
+        <Link className="navbar-brand" href="/#page-top">Joshua Wu</Link>
 
         <button
           className="navbar-toggler navbar-toggler-right font-weight-bold bg-primary text-white rounded"
