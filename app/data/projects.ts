@@ -183,6 +183,31 @@ export const projects: Project[] = [
 
 export const research: Project[] = [
   {
+    id: "piccolissimo",
+    title: "Piccolissimo: Tiny 360° UAV Imager",
+    image: "/assets/portfolio/piccolissimo.jpg",
+    alt: "Piccolissimo flying robots, maneuverable and mini versions, next to a US quarter",
+    description: [
+      "Research Assistant and Team Lead in the Modular Robotics Lab (ModLab), GRASP Lab, University of Pennsylvania, advised by Dr. Mark Yim (Sept 2026 – Present)",
+      "Leading a 6-person team building an imager for Piccolissimo, the world’s smallest self-powered controllable flying robot",
+      "Integrated a 128-pixel TSL1401 linear sensor, nRF54L15 microcontroller board, and J-Link programming/power setup into a working bench prototype that forms 2D images",
+      "Developed Zephyr firmware in C with automatic exposure control and live image streaming to a Python viewer at ~40 lines/s",
+      "Validating hardware-timed DMA readout and Bluetooth LE streaming for untethered operation",
+    ],
+    skills: [
+      "Embedded Systems",
+      "C",
+      "nRF Microcontrollers",
+      "SPI",
+      "Sensor Integration",
+      "Image Reconstruction",
+      "Computer Vision",
+      "SLAM",
+      "Electronic Circuit Design",
+      "Python",
+    ],
+  },
+  {
     id: "printer-attack",
     title: "3D Printer Undetectable Geometric Attack",
     image: "/assets/portfolio/hackscreenshot.png",
