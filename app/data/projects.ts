@@ -12,6 +12,36 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: "pick-and-place",
+    title: "UPenn MEAM 5200 Pick-and-Place Competition",
+    image: "/assets/portfolio/pick_and_place.jpg",
+    alt: "Pick-and-Place Competition",
+    description: [
+      "Placed 1st of 20 teams",
+      "Developed the tower-stacking algorithm, including standing a 100 mm block upright to double its height contribution",
+      "Led competition strategy and competition-day operations, resolving field layout differences and robot calibration offsets",
+      "With a 4-person team, built an autonomous system that detects blocks with a wrist camera, grasps them, and stacks them against an opposing robot",
+      "Team results: 200 mm tower in under 3 minutes in competition and 250 mm in hardware testing; closed-loop turntable catching succeeded on 19 of 19 attempts in Gazebo and 517 of 520 in offline tests",
+    ],
+    links: [
+      { label: "Simulation", url: "https://youtu.be/ZqjnQVY_oSg", text: "Watch Video" },
+      { label: "Hardware Tests", url: "https://youtu.be/W3UAuNrK4s0", text: "Watch Video" },
+      { label: "Game Day", url: "https://youtu.be/tOQQabe6P_s", text: "Watch Video" },
+    ],
+    skills: [
+      "Robot Manipulation",
+      "Motion Planning",
+      "Computer Vision",
+      "Sim2real",
+      "Franka Panda",
+      "Robot Operating System (ROS)",
+      "ROS Gazebo",
+      "AprilTags",
+      "Trajectory Optimization",
+      "Python",
+    ],
+  },
+  {
     id: "card-shuffler",
     title: "Automatic Card Shuffler",
     image: "/assets/portfolio/project1.png",
