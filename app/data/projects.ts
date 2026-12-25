@@ -171,6 +171,11 @@ export const projects: Project[] = [
     title: "Radio Board Redesign for RoboWrestling",
     image: "/assets/portfolio/project6.png",
     alt: "Radio Board PCB Redesign",
+    description: [
+      "Electrical Sub-team Member for RoboJackets RoboWrestling at Georgia Tech",
+      "Rerouted and re-laid out a radio board PCB in Autodesk Eagle, fixing pin access and voltage issues",
+    ],
+    skills: ["PCB Design", "Autodesk Eagle"],
   },
 ];
 
