@@ -26,11 +26,15 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="row justify-content-center mt-4">
+        <div className="row mx-0 justify-content-center mt-4">
           <div className="col-lg-4 d-flex justify-content-center">
-            <a href="/assets/Wu_Joshua_Resume.pdf" download className="btn btn-primary btn-lg d-flex flex-column align-items-center">
+            <a href="/assets/Wu_Joshua_Resume.pdf" download className="btn btn-primary mx-2 btn-lg d-flex flex-column align-items-center">
               <i className="fas fa-file fa-3x mb-2"></i>
               <span>Resume Download</span>
+            </a>
+            <a href="/assets/Wu_Joshua_CV.pdf" download className="btn btn-primary mx-2 btn-lg d-flex flex-column align-items-center">
+              <i className="fas fa-file-lines fa-3x mb-2"></i>
+              <span>CV Download</span>
             </a>
           </div>
         </div>

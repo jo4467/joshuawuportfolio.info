@@ -7214,6 +7214,13 @@ h3 {
     background-color: #fff; }
   .divider-custom.divider-light .divider-custom-icon {
     color: #fff !important; }
+  /* shrink the multi-icon masthead divider so it fits on phones */
+  @media (max-width: 575.98px) {
+    .masthead .divider-custom .divider-custom-icon {
+      font-size: 1.5rem;
+      gap: 0.5rem; }
+      .masthead .divider-custom .divider-custom-icon .icon-line {
+        width: 1rem; } }
 
 .btn-xl {
   padding: 1rem 1.75rem;
