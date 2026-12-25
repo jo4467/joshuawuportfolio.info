@@ -49,7 +49,21 @@ export default function ProjectModal({ project, onClose }: Props) {
                       <div className="divider-custom-line"></div>
                     </div>
 
-                    <img className="img-fluid rounded mb-3" src={project.image} alt={project.alt} />
+                    {project.sideBySide ? (
+                      <div className="d-flex mb-3" style={{ gap: "0.75rem" }}>
+                        {project.sideBySide.map((img) => (
+                          <img
+                            key={img.src}
+                            className="rounded"
+                            style={{ flex: "1 1 0", minWidth: 0, aspectRatio: "1", objectFit: "cover" }}
+                            src={img.src}
+                            alt={img.alt}
+                          />
+                        ))}
+                      </div>
+                    ) : (
+                      <img className="img-fluid rounded mb-3" src={project.image} alt={project.alt} />
+                    )}
 
                     {project.description ? (
                       <div className="text-left mb-5">

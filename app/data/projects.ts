@@ -7,6 +7,7 @@ export type Project = {
   links?: { label: string; url: string; text?: string }[];
   skills?: string[];
   extraImages?: { src: string; alt: string }[];
+  sideBySide?: { src: string; alt: string }[]; // shown in a row in the popup instead of the main image
 };
 
 export const projects: Project[] = [
@@ -27,15 +28,33 @@ export const projects: Project[] = [
       { label: "Video Link", url: "https://www.youtube.com/watch?v=cs_fdS0fooY" },
       { label: "Capstone Final Report", url: "/assets/portfolio/capstone.pdf", text: "View PDF" },
     ],
-    skills: ["STM32", "I2C", "C", "SolidWorks", "3D-Printing", "Electrical System Testing", "Soldering"],
+    skills: [
+      "STM32 Microcontroller Programming",
+      "Embedded Systems",
+      "C",
+      "I2C Programming",
+      "Sensor Integration",
+      "Electronic Circuit Design",
+      "Electro-Mechanical Design",
+      "SolidWorks",
+      "3D Printing",
+      "Soldering",
+    ],
   },
   {
     id: "airflow-tube",
     title: "Self-Stabilizing Airflow Tube",
     image: "/assets/portfolio/project2.png",
     alt: "Self-Stabilizing Airflow Tube",
-    description:
-      "A group project made for a controls class at Georgia Tech. The project served as an attempt to recreate several controls principles learnt in class. The system blows air into the tube via an intake fan and airfoils at the back adjust to keep the tube maintained at a fixed angle. A gyro sensor with 2 servos are used to implement the lead controller tuned with loop shaping.",
+    description: [
+      "Engineered a control system using Airfoils connected to Servos and an IMU to create a self-stabilizing airflow tube activated when wind passes through the system",
+      "Applied Fluid Mechanics Principles to derive the mathematical model for the control system",
+      "Integrated sensor feedback using IMU for real-time angle correction",
+      "Ran sine-sweep system identification on a 4-person team after wind testing diverged from the theoretical model",
+      "Designed a lead controller through loop-shaping and ran it on an Arduino, using IMU feedback to stabilize pitch in real time",
+      "Modeled and fabricated the test setup including a suspended tube with adjustable airfoil mounts",
+      "System uses 2 sg90 servos, Arduino Uno, BNO055 Absolute Orientation IMU",
+    ],
     links: [
       {
         label: "Link to Powerpoint",
@@ -43,7 +62,18 @@ export const projects: Project[] = [
         text: "View Slides",
       },
     ],
-    skills: ["Control Systems Design", "3D Printing", "Soldering", "C++", "Arduino", "CAD"],
+    skills: [
+      "Control Systems Design",
+      "MATLAB",
+      "Simulink",
+      "Arduino",
+      "C++",
+      "Sensor Integration",
+      "I2C Programming",
+      "Mechatronics",
+      "SolidWorks",
+      "3D Printing",
+    ],
   },
   {
     id: "lol-predictor",
@@ -70,7 +100,11 @@ export const projects: Project[] = [
     title: "Swan-Neck Mount for HyTech Racing",
     image: "/assets/portfolio/project5.png",
     alt: "Swan-Neck Mount",
-    extraImages: [{ src: "/assets/portfolio/swan_neck_original.png", alt: "Swan-neck mount before material reduction" }],
+    description: ["Reduced swan-neck wing mount material by 30% using SolidWorks FEA topology studies"],
+    sideBySide: [
+      { src: "/assets/portfolio/swan_neck_original.png", alt: "Swan-neck mount before material reduction" },
+      { src: "/assets/portfolio/project5.png", alt: "Swan-neck mount after material reduction" },
+    ],
   },
   {
     id: "radio-board",
