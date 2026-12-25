@@ -27,6 +27,7 @@ export const projects: Project[] = [
       { label: "Simulation", url: "https://youtu.be/ZqjnQVY_oSg", text: "Watch Video" },
       { label: "Hardware Tests", url: "https://youtu.be/W3UAuNrK4s0", text: "Watch Video" },
       { label: "Game Day", url: "https://youtu.be/tOQQabe6P_s", text: "Watch Video" },
+      { label: "Final Report", url: "/assets/portfolio/meam5200_final.pdf", text: "View PDF" },
     ],
     skills: [
       "Robot Manipulation",
@@ -161,6 +162,7 @@ export const projects: Project[] = [
     image: "/assets/portfolio/project5.png",
     alt: "Swan-Neck Mount",
     description: ["Reduced swan-neck wing mount material by 30% using SolidWorks FEA topology studies"],
+    skills: ["SolidWorks", "Finite Element Analysis (FEA)", "Topology Optimization", "Computer-Aided Design (CAD)", "Mechanical Product Design"],
     sideBySide: [
       { src: "/assets/portfolio/swan_neck_original.png", alt: "Swan-neck mount before material reduction" },
       { src: "/assets/portfolio/project5.png", alt: "Swan-neck mount after material reduction" },
