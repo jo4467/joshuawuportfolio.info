@@ -53,7 +53,15 @@ export default function ProjectModal({ project, onClose }: Props) {
 
                     {project.description ? (
                       <div className="text-left mb-5">
-                        <p className="mb-0">{project.description}</p>
+                        {Array.isArray(project.description) ? (
+                          <ul className="mb-3 pl-4">
+                            {project.description.map((point) => (
+                              <li key={point}>{point}</li>
+                            ))}
+                          </ul>
+                        ) : (
+                          <p className="mb-0">{project.description}</p>
+                        )}
                         {project.links?.map((link) => (
                           <p className="mb-0" key={link.url}>
                             {link.label}:{" "}

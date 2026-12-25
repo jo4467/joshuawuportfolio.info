@@ -3,7 +3,7 @@ export type Project = {
   title: string;
   image: string;
   alt: string;
-  description?: string;
+  description?: string | string[]; // an array shows as bullet points
   links?: { label: string; url: string; text?: string }[];
   skills?: string[];
   extraImages?: { src: string; alt: string }[];
@@ -15,8 +15,14 @@ export const projects: Project[] = [
     title: "Automatic Card Shuffler",
     image: "/assets/portfolio/project1.png",
     alt: "Automatic Card Shuffler",
-    description:
-      "This is an Automatic Card Shuffler I built as a personal project for the trading card game Magic: The Gathering. The system uses an ultrasonic sensor to detect the presence of the cards, and uses 2 flywheels attached to DC motors to spin the cards into the middle pile. The system automatically stops when it detects that all cards have been shuffled. I personally did all the CAD prototyping, the electrical circuit design, and the programming. I later furthered this project by expanding upon it for Senior Capstone.",
+    description: [
+      "Designed Autonomous System for shuffling cards for TCGs",
+      "Prototyped a dual-flywheel mechanism that shuffled a full Magic: The Gathering deck in 3.5 seconds, with no jams or card damage during testing",
+      "Programmed an STM32 microcontroller in C to control DC motors through DRV8833 drivers and interface with ultrasonic and I2C sensors",
+      "Designed, soldered, and debugged the electrical system using a multimeter and serial monitoring",
+      "Led a 6-person capstone team to further enhance and develop the project for sleeved and unsleeved trading cards, guided by survey feedback from 39 potential users",
+      "Modeled parts in SolidWorks and iterated on 3D-printed prototypes, designing for 0.05-0.3 mm fit tolerances",
+    ],
     links: [
       { label: "Video Link", url: "https://www.youtube.com/watch?v=cs_fdS0fooY" },
       { label: "Capstone Final Report", url: "/assets/portfolio/capstone.pdf", text: "View PDF" },
@@ -64,6 +70,7 @@ export const projects: Project[] = [
     title: "Swan-Neck Mount for HyTech Racing",
     image: "/assets/portfolio/project5.png",
     alt: "Swan-Neck Mount",
+    extraImages: [{ src: "/assets/portfolio/swan_neck_original.png", alt: "Swan-neck mount before material reduction" }],
   },
   {
     id: "radio-board",
