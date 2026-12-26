@@ -238,12 +238,6 @@ export const research: Project[] = [
     ],
   },
   {
-    id: "ros-migration",
-    title: "ROS 1 to ROS 2 Migration for miniature AV",
-    image: "/assets/portfolio/research2.png",
-    alt: "ROS 1 to ROS 2 Migration",
-  },
-  {
     id: "ndt-end-effector",
     title: "Nondestructive Testing End Effector",
     image: "/assets/portfolio/research3.png",
