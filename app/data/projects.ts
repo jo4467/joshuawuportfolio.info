@@ -212,8 +212,14 @@ export const research: Project[] = [
     title: "3D Printer Undetectable Geometric Attack",
     image: "/assets/portfolio/hackscreenshot.png",
     alt: "3D Printer Undetectable Geometric Attack",
-    description:
-      "Worked on a project in Dr Jun Ueda's lab to prove a fundamental flaw in a Delta Parallel Robot allowing for undetectable attacks on 3D Printers with similar configuration. The project involved tearing apart an FLSUN 3D printer in order to implement a physical hardware attack which would replicate a theoretically possible software attack. Step signals from the PCB were rewired to a hack board and then back to their subsequent motors in order to implement the hack. Paper to be published soon.",
+    description: [
+      "Research Assistant in the Biorobotics and Human Modeling Laboratory (BRHML), Georgia Institute of Technology, advised by Dr. Jun Ueda (Jan 2026 – May 2026)",
+      "Built a hardware proof-of-concept demonstrating visually undetectable sabotage attacks on Delta parallel 3D printers",
+      "Designed and assembled a signal-interception system using an STM32 microcontroller, supplementary motor drivers, and a multiplexer",
+      "Produced geometric deformations that compromise print strength and functionality",
+      "Spoofed the monitoring camera feed in Python to compensate end-effector tracking and hide the attack",
+      "Validated signal timing and debugged the electrical system with an oscilloscope and multimeter; presented findings to the research team",
+    ],
     skills: ["Oscilloscope", "Multimeter", "STM32", "SPI", "C", "Gcode", "Mechatronics"],
     extraImages: [
       { src: "/assets/portfolio/work_flow_nominal.png", alt: "Standard flowchart" },
