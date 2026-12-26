@@ -242,6 +242,11 @@ export const research: Project[] = [
     title: "Nondestructive Testing End Effector",
     image: "/assets/portfolio/research3.png",
     alt: "Nondestructive Testing End Effector",
+    description: [
+      "Research Assistant in the Bruun Automation Research (BAR) Lab, Georgia Institute of Technology, advised by Dr. Edvard P.G. Bruun (May 2025 – Aug 2025)",
+      "Designed laser and infrared camera end-effectors in SolidWorks to inspect heat propagation through cracks, mounting to ATI quick changers",
+      "Conducted literature reviews on nondestructive testing systems",
+    ],
   },
   {
     id: "foot-sensor-mount",
