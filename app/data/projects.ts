@@ -120,6 +120,7 @@ export const projects: Project[] = [
       "Debugging",
       "Literature Reviews",
     ],
+    extraImages: [{ src: "/assets/portfolio/mnist_error.jpg", alt: "Training and validation error over 100 epochs, with validation error ending below the 3.5% target" }],
   },
   {
     id: "card-shuffler",
