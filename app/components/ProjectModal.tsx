@@ -96,6 +96,15 @@ export default function ProjectModal({ project, onClose }: Props) {
                       <img key={img.src} className="img-fluid rounded mb-3" src={img.src} alt={img.alt} />
                     ))}
 
+                    {project.sampleText && (
+                      <div className="text-left mt-3 mb-5">
+                        <h5>{project.sampleText.label}</h5>
+                        <blockquote className="border rounded bg-light p-3 mb-0 font-italic">
+                          {project.sampleText.text}
+                        </blockquote>
+                      </div>
+                    )}
+
                     <button className="btn btn-primary" type="button" onClick={onClose}>
                       <i className="fas fa-times mr-1"></i>Close
                     </button>
