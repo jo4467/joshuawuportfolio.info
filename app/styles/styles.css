@@ -7324,10 +7324,16 @@ h3 {
     transition: all 0.2s ease-in-out;
     opacity: 0;
     background-color: rgba(244, 161, 0, 0.9); }
-    .portfolio .portfolio-item .portfolio-item-caption:hover {
+    .portfolio .portfolio-item .portfolio-item-caption:hover,
+    .portfolio .portfolio-item:focus-visible .portfolio-item-caption {
       opacity: 1; }
     .portfolio .portfolio-item .portfolio-item-caption .portfolio-item-caption-content {
-      font-size: 1.5rem; }
+      font-size: 1.5rem;
+      line-height: 1.25; }
+
+@media (max-width: 767.98px) {
+  .portfolio .portfolio-item .portfolio-item-caption .portfolio-item-caption-content {
+    font-size: 1.125rem; } }
 
 .portfolio-modal .portfolio-modal-title {
   font-size: 2.25rem;
