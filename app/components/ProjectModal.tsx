@@ -62,7 +62,10 @@ export default function ProjectModal({ project, onClose }: Props) {
                         ))}
                       </div>
                     ) : (
-                      <img className="img-fluid rounded mb-3" src={project.image} alt={project.alt} />
+                      <figure className="mb-3">
+                        <img className="img-fluid rounded" src={project.image} alt={project.alt} />
+                        {project.imageCaption && <figcaption className="text-muted mt-1">{project.imageCaption}</figcaption>}
+                      </figure>
                     )}
 
                     {project.description ? (

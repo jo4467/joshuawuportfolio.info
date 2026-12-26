@@ -3,6 +3,7 @@ export type Project = {
   title: string;
   image: string;
   alt: string;
+  imageCaption?: string; // shown under the main image in the popup
   description?: string | string[]; // an array shows as bullet points
   links?: { label: string; url: string; text?: string }[];
   skills?: string[];
@@ -320,7 +321,19 @@ export const research: Project[] = [
   {
     id: "foot-sensor-mount",
     title: "Humanoid Robot Foot Sensor Mount",
-    image: "/assets/portfolio/research4.png",
-    alt: "Humanoid Robot Sensor Mount",
+    image: "/assets/portfolio/tarsal_segment.png",
+    alt: "CAD model of the tarsal segment",
+    imageCaption: "Tarsal Segment",
+    description: [
+      "Research Assistant in the Agile Locomotion and Manipulation Research Lab, Georgia Institute of Technology, advised by Dr. Ye Zhao (Jan 2023 – Dec 2023)",
+      "Designed and 3D printed mounts for foot pressure and sound sensors on Cassie robots using Onshape",
+      "Constructed sample terrain for Instron testing using power tools and machining",
+      "Fabricated PCBs with reflow soldering",
+    ],
+    skills: ["Onshape", "Computer-Aided Design (CAD)", "3D Printing", "Machining", "Instron Testing", "PCB Fabrication", "Reflow Soldering"],
+    extraImages: [
+      { src: "/assets/portfolio/sound_sensor_mount.png", alt: "CAD model of the sound sensor mount", caption: "Sound Sensor Mount" },
+      { src: "/assets/portfolio/pi_zero_mount.png", alt: "CAD model of the Pi Zero mount", caption: "Pi Zero Mount" },
+    ],
   },
 ];
