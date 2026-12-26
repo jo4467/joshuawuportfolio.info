@@ -96,6 +96,11 @@ export const projects: Project[] = [
       "NumPy",
       "Jupyter",
     ],
+    extraImages: [
+      { src: "/assets/portfolio/cnn_training_error.jpg", alt: "Training and validation error over 200 epochs, with validation error ending below the 10% target" },
+      { src: "/assets/portfolio/cnn_class_error.jpg", alt: "Validation error for animal and vehicle classes over 75 epochs" },
+      { src: "/assets/portfolio/cnn_pruning.jpg", alt: "Validation error against percentage of weights pruned, with and without fine-tuning" },
+    ],
   },
   {
     id: "mnist-mlp",
