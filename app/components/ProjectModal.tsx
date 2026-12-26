@@ -93,7 +93,10 @@ export default function ProjectModal({ project, onClose }: Props) {
                     )}
 
                     {project.extraImages?.map((img) => (
-                      <img key={img.src} className="img-fluid rounded mb-3" src={img.src} alt={img.alt} />
+                      <figure key={img.src} className={img.caption ? "mb-4" : "mb-3"}>
+                        <img className="img-fluid rounded" src={img.src} alt={img.alt} />
+                        {img.caption && <figcaption className="text-muted mt-1">{img.caption}</figcaption>}
+                      </figure>
                     ))}
 
                     {project.sampleText && (

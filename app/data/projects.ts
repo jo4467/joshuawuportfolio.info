@@ -6,7 +6,7 @@ export type Project = {
   description?: string | string[]; // an array shows as bullet points
   links?: { label: string; url: string; text?: string }[];
   skills?: string[];
-  extraImages?: { src: string; alt: string }[];
+  extraImages?: { src: string; alt: string; caption?: string }[];
   sideBySide?: { src: string; alt: string }[]; // shown in a row in the popup instead of the main image
   sampleText?: { label: string; text: string }; // shown in a quote box under the extra images
 };
@@ -97,9 +97,9 @@ export const projects: Project[] = [
       "Jupyter",
     ],
     extraImages: [
-      { src: "/assets/portfolio/cnn_training_error.jpg", alt: "Training and validation error over 200 epochs, with validation error ending below the 10% target" },
-      { src: "/assets/portfolio/cnn_class_error.jpg", alt: "Validation error for animal and vehicle classes over 75 epochs" },
-      { src: "/assets/portfolio/cnn_pruning.jpg", alt: "Validation error against percentage of weights pruned, with and without fine-tuning" },
+      { src: "/assets/portfolio/cnn_training_error.jpg", alt: "Training and validation error over 200 epochs, with validation error ending below the 10% target", caption: "Overall error during training" },
+      { src: "/assets/portfolio/cnn_class_error.jpg", alt: "Validation error for animal and vehicle classes over 75 epochs", caption: "Error by class group: animals vs. vehicles" },
+      { src: "/assets/portfolio/cnn_pruning.jpg", alt: "Validation error against percentage of weights pruned, with and without fine-tuning", caption: "Error after pruning, with and without fine-tuning" },
     ],
   },
   {
